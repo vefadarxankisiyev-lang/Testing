@@ -1,2 +1,2 @@
-# Testing
-Test-Plan , Test cases 
+# Test Documentation
+Test-Plan , Test cases , Checklist
